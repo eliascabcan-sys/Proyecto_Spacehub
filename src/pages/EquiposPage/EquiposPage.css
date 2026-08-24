@@ -1,0 +1,212 @@
+* {
+  box-sizing: border-box;
+}
+
+.equipos-page {
+  width: 100%;
+  min-height: 100%;
+  padding: 35px 35px;
+  background: #0d1628;
+  color: #f8fafc;
+}
+
+.equipos-heading h1 {
+  margin: 0;
+  color: #f8fafc;
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: -0.3px;
+}
+
+.equipos-heading p {
+  margin: 8px 0 0;
+  color: #7890ad;
+  font-family: monospace;
+  font-size: 14px;
+}
+
+.equipos-line {
+  height: 1px;
+  margin: 18px 0 30px;
+  background: #1e293b;
+}
+
+.equipos-table-container {
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid #243149;
+  border-radius: 18px;
+  background: #020617;
+}
+
+.equipos-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.equipos-table thead {
+  background: #10192b;
+}
+
+.equipos-table th {
+  height: 52px;
+  padding: 0 16px;
+  text-align: left;
+  color: #9db0c9;
+  font-family: monospace;
+  font-size: 12px;
+  font-weight: 600;
+  border-bottom: 1px solid #243149;
+}
+
+.equipos-table th:nth-child(1) {
+  width: 15%;
+}
+
+.equipos-table th:nth-child(2) {
+  width: 28%;
+}
+
+.equipos-table th:nth-child(3) {
+  width: 19%;
+}
+
+.equipos-table th:nth-child(4) {
+  width: 19%;
+}
+
+.equipos-table th:nth-child(5) {
+  width: 19%;
+}
+
+.equipos-table td {
+  height: 55px;
+  padding: 0 16px;
+  border-bottom: 1px solid #1c273b;
+  font-family: monospace;
+  font-size: 12px;
+  color: #a8bdd7;
+}
+
+.equipos-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.equipos-table tbody tr {
+  transition: background 0.15s ease;
+}
+
+.equipos-table tbody tr:hover {
+  background: #081121;
+}
+
+.placa {
+  color: #39d300 !important;
+  font-weight: 600;
+}
+
+.modelo {
+  color: #f8fafc !important;
+  font-weight: 700;
+}
+
+.especificacion {
+  color: #a8bdd7 !important;
+}
+
+.estado {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 25px;
+  padding: 0 11px;
+  border-radius: 5px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.estado-operativo {
+  background: rgba(0, 180, 120, 0.13);
+  border: 1px solid #087b58;
+  color: #00d995;
+}
+
+.estado-mantenimiento {
+  background: rgba(245, 115, 0, 0.13);
+  border: 1px solid #a64d00;
+  color: #ff9d22;
+}
+
+.acciones {
+  color: #526b91 !important;
+  text-align: right;
+  font-size: 11px !important;
+}
+
+@media (max-width: 900px) {
+
+  .equipos-page {
+    padding: 30px 25px;
+  }
+
+  .equipos-table th {
+    height: 50px;
+    font-size: 11px;
+  }
+
+  .equipos-table td {
+    height: 52px;
+    font-size: 11px;
+  }
+
+}
+
+
+@media (max-width: 700px) {
+
+  .equipos-page {
+    padding: 25px 15px;
+  }
+
+  .equipos-heading h1 {
+    font-size: 23px;
+  }
+
+  .equipos-heading p {
+    font-size: 13px;
+  }
+
+  .equipos-table-container {
+    overflow-x: auto;
+  }
+
+  .equipos-table {
+    min-width: 750px;
+  }
+
+  .equipos-table th {
+    height: 50px;
+    padding: 0 14px;
+  }
+
+  .equipos-table td {
+    height: 52px;
+    padding: 0 14px;
+  }
+}
+
+
+@media (max-width: 450px) {
+  .equipos-page {
+    padding: 22px 12px;
+  }
+
+  .equipos-heading h1 {
+    font-size: 21px;
+  }
+
+  .equipos-heading p {
+    font-size: 12px;
+  }
+}

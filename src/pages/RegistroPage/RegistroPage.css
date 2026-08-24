@@ -1,0 +1,253 @@
+* {
+  box-sizing: border-box;
+}
+
+.registro-page {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 20px;
+  position: relative;
+  overflow: hidden;
+  background: #030712;
+  color: #f1f5f9;
+}
+
+.registro-background {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.registro-glow {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(100px);
+  opacity: 0.16;
+}
+
+.registro-card {
+  width: 100%;
+  max-width: 560px;
+  position: relative;
+  z-index: 2;
+  padding: 30px;
+  background: rgba(15, 23, 42, 0.95);
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  border-radius: 24px;
+  box-shadow:
+    0 30px 80px rgba(0, 0, 0, 0.55),
+    0 0 0 1px rgba(255, 255, 255, 0.02);
+  backdrop-filter: blur(18px);
+}
+
+.registro-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.registro-icon {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 15px;
+  background: rgba(0, 169, 227, 0.1);
+  border: 1px solid rgba(0, 169, 227, 0.25);
+  font-size: 24px;
+}
+
+.registro-header h1 {
+  margin: 0;
+  color: #20bfff;
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: 0.4px;
+}
+
+.registro-header p {
+  margin: 5px 0 0;
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.registro-line {
+  height: 1px;
+  background: rgba(148, 163, 184, 0.13);
+  margin: 25px 0;
+}
+
+.registro-group {
+  flex: 1;
+  margin-bottom: 17px;
+}
+
+.registro-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: #a5b4c7;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.registro-group input,
+.registro-group select {
+  width: 100%;
+  height: 47px;
+  padding: 0 13px;
+  border: 1px solid #26334a;
+  border-radius: 12px;
+  outline: none;
+  background: #020617;
+  color: #f8fafc;
+  font-size: 13px;
+  transition: 0.2s ease;
+}
+
+.registro-group input::placeholder {
+  color: #475569;
+}
+
+.registro-group input:focus,
+.registro-group select:focus {
+  border-color: #39d300;
+  box-shadow:
+    0 0 0 3px rgba(57, 211, 0, 0.07);
+}
+
+.registro-group select {
+  cursor: pointer;
+}
+
+.registro-group select option {
+  background: #020617;
+  color: white;
+}
+
+.registro-row {
+  display: flex;
+  gap: 10px;
+}
+
+.registro-info {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  margin: 5px 0 22px;
+  padding: 12px 14px;
+  border-radius: 11px;
+  background: rgba(0, 169, 227, 0.06);
+  border: 1px solid rgba(0, 169, 227, 0.12);
+}
+
+.registro-info span {
+  font-size: 13px;
+}
+
+.registro-info p {
+  margin: 0;
+  color: #64748b;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.registro-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.registro-cancelar,
+.registro-submit {
+  height: 46px;
+  padding: 0 20px;
+  border-radius: 11px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.registro-cancelar {
+  border: none;
+  background: #1e293b;
+  color: #cbd5e1;
+}
+
+.registro-cancelar:hover {
+  background: #334155;
+}
+
+.registro-submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: none;
+  background: linear-gradient(
+    135deg,
+    #0ea5e9,
+    #009fe3
+  );
+  color: white;
+  box-shadow:
+    0 8px 25px rgba(0, 169, 227, 0.18);
+}
+
+.registro-submit:hover {
+  transform: translateY(-1px);
+  box-shadow:
+    0 12px 30px rgba(0, 169, 227, 0.28);
+}
+
+.registro-submit:active {
+  transform: translateY(0);
+}
+
+.registro-footer {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 22px;
+  color: #475569;
+  font-size: 9px;
+}
+
+@media (max-width: 600px) {
+  .registro-page {
+    align-items: flex-start;
+    padding: 20px 15px;
+  }
+
+  .registro-card {
+    padding: 22px 18px;
+    border-radius: 20px;
+  }
+
+  .registro-header h1 {
+    font-size: 18px;
+  }
+
+  .registro-row {
+    flex-direction: column;
+
+    gap: 0;
+  }
+
+  .registro-actions {
+    flex-direction: column-reverse;
+  }
+
+  .registro-cancelar,
+  .registro-submit {
+    width: 100%;
+  }
+
+  .registro-footer {
+    flex-wrap: wrap;
+  }
+}

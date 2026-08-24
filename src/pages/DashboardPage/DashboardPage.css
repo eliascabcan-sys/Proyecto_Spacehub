@@ -1,0 +1,425 @@
+.dash-container {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 35px 35px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  font-family: system-ui, -apple-system, sans-serif;
+  color: #e2e8f0;
+}
+
+.dash-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.dash-title {
+  font-size: 26px;
+  font-weight: 800;
+  margin: 0;
+  color: #ffffff;
+  letter-spacing: -0.3px;
+}
+
+.dash-sub {
+  font-size: 14px;
+  color: #94a3b8;
+  margin: 7px 0 0;
+}
+
+.status-pill {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  background-color: #14532d;
+  color: #4ade80;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 8px 15px;
+  border-radius: 9999px;
+  white-space: nowrap;
+}
+
+.status-pill-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 9999px;
+  background-color: #4ade80;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(250px, 1fr));
+  gap: 18px;
+}
+
+.stat-card {
+  background-color: #111827;
+  border: 1px solid #1e293b;
+  border-radius: 15px;
+  padding: 20px 22px;
+  min-height: 135px;
+  transition: 0.2s ease;
+}
+
+.stat-card:hover {
+  border-color: #334155;
+  transform: translateY(-2px);
+}
+
+.stat-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: #64748b;
+  margin: 0;
+}
+
+.stat-value {
+  font-size: 32px;
+  font-weight: 800;
+  color: #ffffff;
+  margin: 8px 0;
+}
+
+.stat-value-green {
+  color: #4ade80;
+}
+
+.stat-value-blue {
+  color: #38bdf8;
+}
+
+.stat-value-orange {
+  color: #fb923c;
+}
+
+.stat-detail {
+  font-size: 13px;
+  color: #94a3b8;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.stat-detail-blue {
+  color: #38bdf8;
+}
+
+.stat-detail-orange {
+  color: #fb923c;
+}
+
+.dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 9999px;
+  display: inline-block;
+}
+
+.dot-green {
+  background-color: #4ade80;
+}
+
+.dot-orange {
+  background-color: #fbbf24;
+}
+
+.panels-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 18px;
+}
+
+.panel {
+  background-color: #111827;
+  border: 1px solid #1e293b;
+  border-radius: 15px;
+  padding: 22px;
+  min-height: 300px;
+}
+
+.panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 700;
+  color: #e2e8f0;
+  margin-bottom: 22px;
+}
+
+.panel-tag {
+  font-size: 11px;
+  font-weight: 700;
+  color: #64748b;
+}
+
+.lab-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.lab-row-top {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin-bottom: 7px;
+}
+
+.lab-name {
+  color: #cbd5e1;
+}
+
+.lab-percent {
+  font-weight: 700;
+}
+
+.progress-track {
+  background-color: #1e293b;
+  border-radius: 9999px;
+  height: 9px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: 9999px;
+  transition: width 0.4s ease;
+}
+
+.donut-section {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.donut {
+  width: 175px;
+  height: 175px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.donut-hole {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background-color: #111827;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.donut-number {
+  font-size: 26px;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.donut-caption {
+  font-size: 10px;
+  color: #4ade80;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
+.weekly-box {
+  flex: 1;
+  min-width: 190px;
+}
+
+.weekly-title {
+  font-size: 13px;
+  color: #94a3b8;
+  margin: 0 0 9px;
+}
+
+.weekly-bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 9px;
+  height: 115px;
+  background-color: #0b1220;
+  border: 1px solid #1e293b;
+  border-radius: 9px;
+  padding: 10px;
+}
+
+.weekly-bar-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  flex: 1;
+  height: 100%;
+  gap: 5px;
+}
+
+.weekly-bar {
+  width: 60%;
+  background-color: #334155;
+  border-radius: 3px 3px 0 0;
+  min-height: 5px;
+}
+
+.weekly-bar-active {
+  background-color: #39A900;
+}
+
+.weekly-day {
+  font-size: 10px;
+  color: #64748b;
+}
+
+.donut-legend {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 20px;
+  font-size: 13px;
+  color: #cbd5e1;
+}
+
+.donut-legend span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+@media (max-width: 1000px) {
+
+  .dash-container {
+    padding: 30px 25px;
+  }
+
+  .panels-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+
+  .dash-container {
+    padding: 25px 18px;
+    gap: 18px;
+  }
+
+  .dash-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .dash-title {
+    font-size: 23px;
+  }
+
+  .dash-sub {
+    font-size: 13px;
+  }
+
+  .status-pill {
+    font-size: 11px;
+    padding: 7px 13px;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .stat-card {
+    min-height: 125px;
+    padding: 18px;
+  }
+
+  .stat-value {
+    font-size: 29px;
+  }
+
+  .panel {
+    padding: 18px;
+    min-height: auto;
+  }
+
+  .donut-section {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .donut {
+    width: 160px;
+    height: 160px;
+  }
+
+  .donut-hole {
+    width: 110px;
+    height: 110px;
+  }
+
+  .weekly-box {
+    width: 100%;
+  }
+}
+
+@media (max-width: 450px) {
+
+  .dash-container {
+    padding: 22px 14px;
+  }
+
+  .dash-title {
+    font-size: 21px;
+  }
+
+  .dash-sub {
+    font-size: 12px;
+  }
+
+  .stat-card {
+    padding: 17px;
+  }
+
+  .stat-value {
+    font-size: 27px;
+  }
+
+  .panel {
+    padding: 16px;
+  }
+
+  .panel-header {
+    font-size: 13px;
+  }
+
+  .lab-row-top {
+    font-size: 12px;
+  }
+
+  .progress-track {
+    height: 8px;
+  }
+
+  .weekly-bars {
+    height: 105px;
+    gap: 6px;
+  }
+
+  .donut-legend {
+    gap: 12px;
+    font-size: 12px;
+  }
+}
